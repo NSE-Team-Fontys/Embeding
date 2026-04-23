@@ -1,0 +1,535 @@
+Survey question: "Would you like to give your institution any other feedback on the teachers on your course programme?"
+Query used: "Slow grading"
+Threshold: 0.6
+Responses retrieved: 176 of 999
+
+---
+[inst:2] (score: 0.80)
+I am really frustrated with the grading process; [NAME] is grading so slowly.
+
+[inst:2] (score: 0.78)
+I feel like the grading process is unnecessarily slow, especially coming from Smith's module.
+
+[inst:1] (score: 0.78)
+Smith's grading is so slow, I really need feedback on that process.
+
+[inst:2] (score: 0.77)
+Can someone please address [NAME]'s extremely slow grading? It affects our study planning significantly.
+
+[inst:2] (score: 0.76)
+Kunnen we wat feedback geven over [NAME] grading? Het tempo is erg traag, echt.
+
+[inst:2] (score: 0.76)
+Kunnen we vragen om een betere grading planning? [NAME] is te langzaam.
+
+[inst:1] (score: 0.75)
+Honestly, [NAME]'s grading is agonizingly slow, it's really impacting my academic stress level.
+
+[inst:1] (score: 0.75)
+Smith's slow grading process needs reviewing because it adds unnecessary stress.
+
+[inst:2] (score: 0.75)
+Really disappointed with how slow [NAME] is grading; we need timely evaluations.
+
+[inst:1] (score: 0.75)
+Honestly, I feel that [NAME] is grading way too slowly, and we deserve prompt results.
+
+[inst:1] (score: 0.75)
+Smith's grading process seems unnecessarily slow, which is making the learning experience frustratingly difficult.
+
+[inst:2] (score: 0.75)
+We really need improvement regarding [NAME]’s grading speed; het is gewoon te traag.
+
+[inst:1] (score: 0.74)
+Smith's grading is incredibly slow, which is really frustrating for my studies.
+
+[inst:2] (score: 0.74)
+Please address [NAME]'s grading pace; this slow feedback cycle is truly hindering our progress.
+
+[inst:1] (score: 0.74)
+Honestly, [NAME]'s slow grading habits are negatively impacting my confidence in this course.
+
+[inst:1] (score: 0.73)
+Seriously, [NAME]'s grading is always so slow; it's really stressing out the whole class.
+
+[inst:2] (score: 0.73)
+De feedback van [NAME] is te langzaam; het zou fijn zijn als de grading sneller kon gaan.
+
+[inst:2] (score: 0.73)
+Smith's grading is painfully slow; we really need a clearer timeline for feedback.
+
+[inst:2] (score: 0.73)
+Smith’s grading is painfully slow; we really need a clearer timeline for feedback.
+
+[inst:1] (score: 0.73)
+Ik hoop dat de afdeling de grading process van [NAME] kan optimaliseren, het is te traag.
+
+[inst:1] (score: 0.73)
+Zou je kunnen vragen om een sneller feedbackproces? [NAME] grading is te traag, echt.
+
+[inst:2] (score: 0.73)
+We really need more efficient grading; [NAME]'s assessments are taking too long to grade.
+
+[inst:2] (score: 0.73)
+Why is [NAME] grading so slow? It really impacts our study schedule and motivation.
+
+[inst:2] (score: 0.73)
+Smith's grading is agonizingly slow, echt frustrerend voor de cursusvoortgang.
+
+[inst:1] (score: 0.72)
+I really need timely grades, [NAME], because this slow grading is causing me unnecessary stress.
+
+[inst:1] (score: 0.72)
+Smith’s grading is always so slow; we really need a clearer timeline for feedback.
+
+[inst:2] (score: 0.72)
+I’m getting very frustrated by [NAME]’s slow turnaround on grading the assignments.
+
+[inst:1] (score: 0.72)
+Smith's grading turnaround time is ridiculously slow; we need a system improvement here.
+
+[inst:1] (score: 0.71)
+Smith's marking process is excessively slow, and it makes us feel undervalued as students.
+
+[inst:2] (score: 0.70)
+Smith's grading process is far too slow; we really need a more efficient turnaround time, honestly.
+
+[inst:2] (score: 0.70)
+Het is te lang wachten op feedback; [NAME] moet de grading process verbeteren.
+
+[inst:1] (score: 0.70)
+[NAME] grading is always a huge bottleneck; we need a much faster system, please?
+
+[inst:2] (score: 0.69)
+Smith’s grading speed is unacceptable, I really need better feedback on this module.
+
+[inst:2] (score: 0.69)
+[NAME] needs to speed up the grading process; we are getting anxious about the results.
+
+[inst:1] (score: 0.69)
+We need a clearer timeline for grading; [NAME]’s delays make it hard to progress.
+
+[inst:2] (score: 0.69)
+Seriously, [NAME] needs to expedite the grading process; our grades are perpetually delayed.
+
+[inst:1] (score: 0.69)
+Kunnen we toch een snellere manier vinden? Smith's grading tempo is gewoon niet te volgen.
+
+[inst:1] (score: 0.69)
+We need better turnaround time; [NAME]'s grading pace is seriously holding back our progress.
+
+[inst:1] (score: 0.68)
+Seriously, [NAME] needs to speed up the grading; it's impacting my progress.
+
+[inst:2] (score: 0.68)
+It would be helpful if [NAME] could manage the grading load more efficiently, please.
+
+[inst:1] (score: 0.68)
+Ik hoop echt dat het grade-process van [NAME] wordt versneld, het is te traag.
+
+[inst:1] (score: 0.68)
+Wij vinden de grading van [NAME] te traag en zouden graag een duidelijke planning willen zien.
+
+[inst:1] (score: 0.68)
+Smith's grading speed is really impacting my ability to progress in this course, I need better feedback.
+
+[inst:2] (score: 0.68)
+Smith’s grading speed is really frustrating; we need a better timeline for our course feedback.
+
+[inst:2] (score: 0.68)
+Wat is de reden voor de trage grading van [NAME]? Dit heeft echt invloed op onze planning.
+
+[inst:1] (score: 0.68)
+The pace of feedback is really slow, which significantly delays my ability to progress.
+
+[inst:1] (score: 0.67)
+Het is erg frustrerend dat [NAME] zo langzaam gradeert; kunnen we een deadline krijgen?
+
+[inst:1] (score: 0.67)
+Smith's grading speed is unacceptable; we need timely assessments to keep progressing.
+
+[inst:1] (score: 0.67)
+I hope [NAME] can improve the grading timeline; we are waiting far too long for results.
+
+[inst:1] (score: 0.67)
+Seriously, [NAME] needs to speed up the grading process; we need our results.
+
+[inst:2] (score: 0.67)
+Seriously, the grading from [NAME] is dragging; please update us on the expected date.
+
+[inst:2] (score: 0.67)
+The excessive delay in grading by [NAME] is causing unnecessary stress among the students.
+
+[inst:2] (score: 0.67)
+Smith's grading process feels stalled; [NAME], to please?
+
+[inst:1] (score: 0.67)
+Kunnen we het beleid rondom grading van [NAME] herzien? Het is echt te traag voor ons.
+
+[inst:2] (score: 0.67)
+Smith's grading speed is unacceptable; we need clearer timelines for course feedback.
+
+[inst:2] (score: 0.66)
+I really hope [NAME] can speed up the grading process for this program.
+
+[inst:1] (score: 0.66)
+Ik zou graag meer feedback geven over de traagheid van [NAME] bij beoordelen.
+
+[inst:2] (score: 0.66)
+Kunt u de beoordelingen van [NAME] wat sneller krijgen? Het is frustrerend.
+
+[inst:2] (score: 0.66)
+The turnaround time for feedback is excessively slow, hindering our learning progress.
+
+[inst:1] (score: 0.66)
+Smith's grading speed is absolutely unacceptable; we need a more prompt assessment turnaround, please.
+
+[inst:2] (score: 0.66)
+I wish [NAME] would speed up grading; waiting weeks for grades feels unnecessarily punitive.
+
+[inst:1] (score: 0.66)
+Can the administration intervene regarding [NAME]'s grading speed? It's affecting our learning cycle.
+
+[inst:1] (score: 0.66)
+It was difficult to gauge success because the parameters for grading were constantly shifting.
+
+[inst:2] (score: 0.66)
+It's very frustrating how slow [NAME] is with the assignments and feedback.
+
+[inst:1] (score: 0.66)
+Ik ben erg gefrustreerd door de trage beoordelingssnelheid van [NAME], het belemmert mij.
+
+[inst:1] (score: 0.66)
+When will we receive grades for this module? [NAME]'s grading pace is really hindering our progress.
+
+[inst:1] (score: 0.66)
+Sometimes it feels too fast; slowing down the pace on complex mathematical derivations would be beneficial.
+
+[inst:2] (score: 0.66)
+I struggle to understand the grading rubric; the expectations feel vague and inconsistent.
+
+[inst:2] (score: 0.66)
+Ik heb echt nodig feedback over de beoordelingssnelheid van [NAME], het is te traag.
+
+[inst:1] (score: 0.66)
+Could someone please expedite [NAME]'s grading? We are genuinely anxious to see our scores.
+
+[inst:2] (score: 0.66)
+De beoordelingsmethodiek voelt ondoorzichtig; we zijn erg verward over de grading.
+
+[inst:1] (score: 0.66)
+Please slow down on the complex statistical concepts; I need more time to process that.
+
+[inst:2] (score: 0.66)
+Honestly, [NAME]'s grading speed is making the whole course feel unpredictable and stressful.
+
+[inst:1] (score: 0.65)
+Please address the excessive grading delays coming from Mr. [NAME] immediately.
+
+[inst:2] (score: 0.65)
+Please look into [NAME]'s grading speed; the current wait time is severely impacting our academic progress.
+
+[inst:2] (score: 0.65)
+It feels like the grading criteria are too demanding given the sheer volume of tasks.
+
+[inst:1] (score: 0.65)
+Is er een reden waarom [NAME] zo langzaam is met het geven van de beoordelingen? Het is te veel.
+
+[inst:2] (score: 0.65)
+I worry about the timing of our submissions because of [NAME]’s incredibly slow marking process.
+
+[inst:2] (score: 0.65)
+The grading from [NAME] is perpetually delayed, causing unnecessary stress for us students.
+
+[inst:1] (score: 0.65)
+Could the institution address [NAME]'s grading speed? It's becoming a major issue for students.
+
+[inst:2] (score: 0.65)
+Smith’s grading delay is impacting our ability to prepare for the next module, honestly.
+
+[inst:2] (score: 0.65)
+We are frustrated by [NAME]’s slow response time on grades; dit zou dringend aangepakt moeten worden.
+
+[inst:2] (score: 0.65)
+Smith’s grading delay is seriously affecting our study pace, we need action.
+
+[inst:2] (score: 0.65)
+Is het mogelijk dat [NAME] de beoordelingen wat sneller kan doen? Dit is erg stressvol.
+
+[inst:1] (score: 0.65)
+It feels like [NAME] is deliberately delaying the grades; it is unprofessional.
+
+[inst:2] (score: 0.64)
+The delay in grades from [NAME] is negatively impacting our progress.
+
+[inst:1] (score: 0.64)
+Ik ben erg teleurgesteld door de trage beoordeling van [NAME] assignments.
+
+[inst:1] (score: 0.64)
+Could the department address [NAME]'s grading speed? The wait times are unbearable.
+
+[inst:2] (score: 0.64)
+Zou [NAME] misschien wat meer duidelijkheid kunnen geven over de timing van de grading?
+
+[inst:1] (score: 0.64)
+Smith's delayed grading makes it impossible to plan for the next modules.
+
+[inst:1] (score: 0.64)
+I struggle to understand the weighting of different components in the final grading rubric.
+
+[inst:1] (score: 0.64)
+Het is erg moeilijk om te studeren met zo'n trage beoordeling van [NAME], dat is echt vervelend.
+
+[inst:2] (score: 0.64)
+[NAME] always takes forever; this grading process needs a major overhaul.
+
+[inst:2] (score: 0.64)
+We need clarity on why [NAME]'s grading takes so long; it impacts our planning.
+
+[inst:1] (score: 0.64)
+Smith's grading speed is seriously affecting my overall academic planning, echt frustrerend.
+
+[inst:2] (score: 0.64)
+Smith's grading turnaround needs improvement; we need timely feedback to adjust our studies.
+
+[inst:2] (score: 0.64)
+Can anyone tell [NAME] to speed up? We really need these grades back soon.
+
+[inst:2] (score: 0.64)
+It would help if the grading criteria were explicitly outlined at the start.
+
+[inst:2] (score: 0.64)
+Doe de gradingplease sneller, [NAME], ik heb die cijfers al weken nodig.
+
+[inst:2] (score: 0.64)
+Nog steeds wachten op Smith's cijfers; dit tempo is echt te traag.
+
+[inst:1] (score: 0.63)
+I feel [NAME] is dragging their feet with the grades; it’s quite stressful.
+
+[inst:1] (score: 0.63)
+Can we talk about [NAME]'s grading timelines? The current pace is really hindering our studies and progress.
+
+[inst:1] (score: 0.63)
+Ik ben erg gefrustreerd door het langzame tempo van [NAME] bij het nakijken van onze assignments.
+
+[inst:1] (score: 0.63)
+Kunnen we ergens feedback geven over het langzame tempo van [NAME] cijferopleving?
+
+[inst:2] (score: 0.63)
+De beoordeling van [NAME] komt te laat; het vertraagt ons hele leerproces, echt.
+
+[inst:2] (score: 0.63)
+Het is frustrerend dat [NAME] beoordelingen zo traag zijn; we moeten weten wat de status is.
+
+[inst:2] (score: 0.63)
+Zou iemand kunnen vragen of [NAME] de beoordeling kan versnellen, please?
+
+[inst:2] (score: 0.63)
+The waiting time for Smith's grades is making this course unnecessarily difficult.
+
+[inst:2] (score: 0.63)
+We are constantly anxious about Smith's grades due to the unpredictable and slow grading schedule.
+
+[inst:1] (score: 0.63)
+Can someone clarify the grading rubric? Het voelt alsof er geen duidelijke verwachtingen zijn.
+
+[inst:1] (score: 0.63)
+The delay in receiving grades from [NAME] makes it hard to know where we stand with the material.
+
+[inst:2] (score: 0.63)
+I don't understand how the grading weight is distributed across the projects.
+
+[inst:1] (score: 0.63)
+Smith's delayed grading really messes up our time management for the next semester, really annoying.
+
+[inst:2] (score: 0.63)
+Ik snap echt niet wat de docent bedoelde met de grading, het was te vaag.
+
+[inst:2] (score: 0.63)
+Kunt u de grading van [NAME] versnellen? De wachttijd is te lang en we kunnen niet plannen.
+
+[inst:2] (score: 0.63)
+Kunnen we wat meer weten over de feedbackcyclus? Smith's grading delay is frustrating.
+
+[inst:1] (score: 0.62)
+Waarom is [NAME] zo langzaam met het teruggeven van onze examens? Dit is slecht.
+
+[inst:1] (score: 0.62)
+I wish [NAME] could grade us quicker; we are waiting for results that are desperately needed.
+
+[inst:1] (score: 0.62)
+Ik ben teleurgesteld over het lage aantal lesuren dit semester.
+
+[inst:2] (score: 0.62)
+Could the department address the grading speed? [NAME]'s turnaround time is becoming a major issue.
+
+[inst:1] (score: 0.62)
+The scoring guide seems contradictory, making it hard to aim for a passing grade.
+
+[inst:1] (score: 0.62)
+Can someone clarify the weight of different components? The grading seems inconsistent.
+
+[inst:1] (score: 0.62)
+Smith's grades are perpetually delayed; please look into improving the turnaround time.
+
+[inst:1] (score: 0.62)
+I am consistently frustrated by [NAME]'s extremely slow feedback turnaround; it causes unnecessary stress.
+
+[inst:1] (score: 0.62)
+Ik moet zeggen dat de feedbackloop met sommige docenten echt traag is en vaak onduidelijk.
+
+[inst:2] (score: 0.62)
+De feedback over de grading was onduidelijk, en ik snap niet wat we precies moeten verbeteren.
+
+[inst:2] (score: 0.62)
+Het is lastig om goed te scoren als de beoordelingscriteria niet expliciet zijn gemaakt.
+
+[inst:1] (score: 0.62)
+Kan iemand mij vertellen waarom [NAME] feedback zo traag is? Ik moet dit cijfer nu echt weten.
+
+[inst:1] (score: 0.62)
+We really need [NAME] to speed up the grades; we can't wait this long for feedback.
+
+[inst:1] (score: 0.62)
+Why is [NAME] always taking so long with grading? It impacts our academic planning significantly.
+
+[inst:1] (score: 0.62)
+I feel confused about how the final grade will be calculated; de criteria zijn te vaag.
+
+[inst:2] (score: 0.62)
+The communication regarding assignments was really vague and slow, making it hard to keep up.
+
+[inst:1] (score: 0.62)
+The assessment expectations changed halfway through the course, leaving us unprepared for grading.
+
+[inst:1] (score: 0.62)
+Het curriculum lijkt te gehaast door de beperkte contacttijd.
+
+[inst:1] (score: 0.62)
+Het is moeilijk om een hoog cijfer te halen als de beoordelingscriteria zo vaag blijven.
+
+[inst:2] (score: 0.62)
+More specific rubrics would help a lot; the marking criteria changed too often.
+
+[inst:1] (score: 0.61)
+I really wish [NAME] would speed up the marking; we need those grades to plan our next courses.
+
+[inst:1] (score: 0.61)
+Ik hoop dat er een verbetering komt in hoe snel [NAME] de taken beoordeelt. Het is echt een probleem.
+
+[inst:1] (score: 0.61)
+Can someone please clarify the grading criteria? The communication on that front was very poor.
+
+[inst:2] (score: 0.61)
+I wish there was a clearer breakdown of how the final grade is calculated.
+
+[inst:1] (score: 0.61)
+The pace was excellent, but I wish the instructors would slow down when covering complex formulas.
+
+[inst:1] (score: 0.61)
+I feel like the pace is often too fast, making some complex topics hard to grasp fully.
+
+[inst:1] (score: 0.61)
+We are struggling to plan our studies because Smith's grades are consistently late.
+
+[inst:1] (score: 0.61)
+It would be great if the instructors could slow down when covering statistical modeling topics.
+
+[inst:2] (score: 0.61)
+Could the teaching staff please clarify the grading rubric before the next assignment?
+
+[inst:1] (score: 0.61)
+Ik snap niet wat de minimale vereisten zijn voor een hoog cijfer; het is te subjectief.
+
+[inst:1] (score: 0.61)
+Die beoordelingssnelheid van [NAME] is echt een probleem voor ons studieritme.
+
+[inst:2] (score: 0.61)
+Misschien kan het systeem worden aangepast zodat [NAME] sneller met het beoordelen kan zijn.
+
+[inst:2] (score: 0.61)
+Can someone address the issue of Smith's delayed grading? [NAME].
+
+[inst:1] (score: 0.61)
+The response time on the online forum is painfully slow, which hinders timely revision.
+
+[inst:2] (score: 0.61)
+[NAME] needs to improve the communication regarding grade release dates.
+
+[inst:1] (score: 0.61)
+Ik verzoek om een betere communicatie over de grading tijden van [NAME].
+
+[inst:1] (score: 0.61)
+I struggled with the grading rubric; the expectations seemed constantly shifting, which was confusing.
+
+[inst:1] (score: 0.61)
+Kunt u het beleid voor feedback aanpassen? [NAME]'s grading turnaround time is simply unacceptable.
+
+[inst:2] (score: 0.61)
+Could the instructors provide clearer guidelines on how assignments will actually be graded?
+
+[inst:2] (score: 0.61)
+I feel like the pace is sometimes too fast to fully grasp the complex material.
+
+[inst:1] (score: 0.61)
+Seriously, [NAME] needs to improve his feedback timeline; this constant delay is stressful.
+
+[inst:2] (score: 0.61)
+Smith's grading delay is impacting our studies and overall motivation, it is a big issue.
+
+[inst:2] (score: 0.61)
+Could we get an update on [NAME]'s grading? We are getting very anxious.
+
+[inst:2] (score: 0.61)
+Ik vind het erg frustrerend dat [NAME] zo langzaam corrigeert, we hebben het resultaat nodig.
+
+[inst:2] (score: 0.60)
+[NAME]’s assignments are always marked so slowly, we need a clear timeline, please.
+
+[inst:1] (score: 0.60)
+De communicatie van docenten is soms heel traag, wat het leerproces flink belemmert.
+
+[inst:1] (score: 0.60)
+The poor synchronization of resources across different modules needs immediate attention from the faculty.
+
+[inst:1] (score: 0.60)
+De vertraging in de beoordeling door [NAME] is erg demotiverend voor de studenten.
+
+[inst:1] (score: 0.60)
+Het feedbackbeleid van de docenten is te vaag en maakt het moeilijk om te verbeteren.
+
+[inst:1] (score: 0.60)
+It was disappointing how few lectures we got, making the learning curve quite steep.
+
+[inst:1] (score: 0.60)
+Het is moeilijk om te studeren als je wacht op [NAME] beoordeling, echt.
+
+[inst:2] (score: 0.60)
+I wish [NAME] would provide more transparent updates on the grading schedule.
+
+[inst:2] (score: 0.60)
+It feels like [NAME] deliberately delays grades, which is incredibly demoralizing for the students.
+
+[inst:2] (score: 0.60)
+Het voelt alsof de koers te gehaast wordt door het beperkte aantal colleges; wij zijn teleurgesteld.
+
+[inst:2] (score: 0.60)
+Please ask [NAME] to grade our work more quickly; the delay is unbearable.
+
+[inst:2] (score: 0.60)
+I rarely manage to get timely advice from the instructors regarding challenging topics.
+
+[inst:2] (score: 0.60)
+Overall, the teaching style is engaging, but slowing down on the core concepts would really help.
+
+[inst:1] (score: 0.60)
+Smith’s grading turnaround time is unacceptable and greatly undermines our ability to learn effectively.
+
+[inst:1] (score: 0.60)
+De communicatie met de docenten is slecht, en ze reageren op e-mails heel traag.
+
+[inst:2] (score: 0.60)
+I think more hands-on time is necessary; the limited hours make deep learning difficult for us.
+
+---
