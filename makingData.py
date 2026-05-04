@@ -5,23 +5,23 @@ import time
 
 # ── Config ────────────────────────────────────────────────────────────────────
 
-OUTPUT_CSV   = 'synthetic_survey_1000.csv'
+OUTPUT_CSV   = 'synthetic_survey_2_1000.csv'
 OLLAMA_MODEL = 'gemma4:e4b'
-BATCH_SIZE   = 12    # responses per call — keep small to avoid truncation
+BATCH_SIZE   = 15    # responses per call — keep small to avoid truncation
 
 QUESTION = "Would you like to give your institution any other feedback on the teachers on your course programme?"
 
 THEMES = [
-    {"name": "Slow grading by Smith",                  "n": 180, "tone": "negative and frustrated. Mention Smith by name in most responses."},
-    {"name": "Insufficient contact hours",              "n": 140, "tone": "negative, disappointed about too few lectures or sessions."},
-    {"name": "Course depth & quality (positive)",       "n": 100, "tone": "positive and impressed with academic depth and real-world relevance."},
-    {"name": "Unclear assessment criteria",             "n": 100, "tone": "negative, confused about rubrics and grading expectations."},
-    {"name": "Poor teacher communication",              "n": 100, "tone": "negative, frustrated by slow or unclear teacher responses."},
-    {"name": "Teaching style & explanation quality",    "n": 100, "tone": "mixed — some praise clarity, others find it too abstract or fast."},
-    {"name": "Workload & time management",              "n":  90, "tone": "negative, overwhelmed by assignment load and deadlines."},
-    {"name": "Student support & teacher availability",  "n":  80, "tone": "negative, teachers hard to reach, office hours rarely available."},
-    {"name": "Technology & online resources",           "n":  60, "tone": "negative, tools unreliable or materials uploaded late."},
-    {"name": "Diversity & inclusivity",                 "n":  50, "tone": "constructive or negative, curriculum lacks diversity or inclusion."},
+    {"name": "Response time of mentors",                "n": 180, "tone": "Negative/frustrated. Mentors take weeks to reply to urgent emails."},
+    {"name": "Lack of 1-to-1 interaction",              "n": 150, "tone": "Negative. Mentoring feels like a group broadcast rather than personal support."},
+    {"name": "High mentor turnover",                    "n": 120, "tone": "Negative. Annoyed by being assigned three different mentors in one year."},
+    {"name": "Accessible & proactive support",          "n": 100, "tone": "Positive. Impressed by mentors who reach out before students ask for help."},
+    {"name": "Generic/impersonal advice",               "n": 100, "tone": "Negative. Feel like the mentor is reading from a script or doesn't know them."},
+    {"name": "Peer mentoring quality",                  "n": 90, "tone": "Mixed. Some find student mentors helpful; others find them poorly trained."},
+    {"name": "Difficulty booking slots",                "n":  80, "tone": "Negative. The booking system is always full or glitches during peak times."},
+    {"name": "Industry/Career focus",                   "n":  80, "tone": "Positive. Grateful for mentors with real-world experience and networking tips"},
+    {"name": "Support for remote/online students",      "n":  60, "tone": "Negative. Online students feel forgotten or excluded from 'campus-only' support."},
+    {"name": "Inconsistent mentor knowledge",           "n":  50, "tone": "Negative. Confused because mentors give advice that contradicts department rules."},
 ]
 
 # ── Generator ─────────────────────────────────────────────────────────────────
